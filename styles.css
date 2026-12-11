@@ -138,6 +138,9 @@ a:hover .nav-j, a:focus-visible .nav-j { transform: translateY(-0.2em) rotate(-7
   border-color: var(--stage);
 }
 .service-card:focus-within { outline: 2px solid var(--cobalt); outline-offset: 4px; }
+/* Pin the "See it in action" link to the bottom so it lines up across cards */
+.service-card { display: flex; flex-direction: column; }
+.service-card > a:last-child { margin-top: auto; padding-top: 1.5rem; align-self: flex-start; }
 
 /* Case card (home preview + hub listing) */
 .case-card {
