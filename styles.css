@@ -124,6 +124,7 @@ a:hover .nav-j, a:focus-visible .nav-j { transform: translateY(-0.2em) rotate(-7
 }
 .link-underline:hover, .link-underline:focus-visible { background-size: 100% 2px; color: var(--cobalt); outline: none; }
 .link-underline.is-active { background-size: 100% 2px; color: var(--cobalt); }
+.link-underline:active { opacity: 0.7; }
 
 /* Service card */
 .service-card {
